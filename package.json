@@ -1,0 +1,1 @@
+{"name":"inventaris-motor-checklist","version":"1.0.0","private":true,"scripts":{"android:add":"cap add android","android:sync":"cap sync android","android:build":"cd android && ./gradlew assembleDebug"},"dependencies":{"@capacitor/core":"^6.2.0","@capacitor/android":"^6.2.0","@supabase/supabase-js":"^2.49.1"},"devDependencies":{"@capacitor/cli":"^6.2.0"}}
